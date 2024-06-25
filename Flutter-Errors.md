@@ -6,5 +6,6 @@ Okay, let's start 🚀!
 
 # Flutter Errors
 ### **To find errors**
-Sometimes there can be errors, but we cannot see any log in the debug console. So, we can use Dart: Capture Logs to see them.
+Sometimes there can be errors, but we cannot see any log in the debug console. So, we can use Dart: Capture Logs feature to see them.
+
 ![image](https://github.com/denizguvel/notebooks/assets/38165076/a99d280b-c7e2-40db-9d5b-a867f1f32532)
