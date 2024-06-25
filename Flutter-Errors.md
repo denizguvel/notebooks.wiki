@@ -16,4 +16,6 @@ None of them worked because I couldn't find the reason for the problem. A few ho
 
 ![image](https://github.com/denizguvel/notebooks/assets/38165076/880590f3-6d13-4874-9c2a-1916ec0cd1cf)
 
+You can find more details from there: https://dartcode.org/docs/logging/#capture-logs-command
+
 So, that's all.
