@@ -9,3 +9,11 @@ Okay, let's start 🚀!
 Sometimes there can be errors, but we cannot see any log in the debug console. So, we can use Dart: Capture Logs feature to see them.
 
 ![image](https://github.com/denizguvel/notebooks/assets/38165076/a99d280b-c7e2-40db-9d5b-a867f1f32532)
+
+_For example:_
+"Today, I created a new Flutter project with a Firebase connection. I started the emulator for debugging. The debug session started but suddenly stopped without any errors. I tried many solutions, especially from this link: https://stackoverflow.com/questions/76003369/flutter-project-does-not-work-on-debug-mode
+None of them worked because I couldn't find the reason for the problem. A few hours later, I learned about the Dart: Capture Logs feature, and then I found the reason."
+
+![image](https://github.com/denizguvel/notebooks/assets/38165076/880590f3-6d13-4874-9c2a-1916ec0cd1cf)
+
+So, that's all.
